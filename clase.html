@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprende Máquinas de Turing</title>
+    <!-- Usamos Bootstrap 5 para que se vea bonito sin esfuerzo -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #f8f9fa; }
+        .hero-section {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 60px 0;
+            margin-bottom: 30px;
+        }
+        .simulator-container {
+            height: 800px; /* Altura del simulador */
+            width: 100%;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+        .theory-card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            margin-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- 1. Encabezado / Título -->
+    <div class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-4 fw-bold">La Máquina de Turing</h1>
+            <p class="lead">Entendiendo el origen de la computación moderna</p>
+        </div>
+    </div>
+
+    <div class="container">
+        
+        <!-- 2. Sección de Teoría (Lo que querías agregar) -->
+        <div class="row mb-5">
+            <div class="col-lg-8 mx-auto">
+                <div class="theory-card">
+                    <h2 class="text-primary mb-4">¿Qué es una Máquina de Turing?</h2>
+                    <p>
+                        Imagina una cinta infinita de papel dividida en cuadros. En cada cuadro se puede escribir un símbolo (como 0 o 1).
+                        Sobre esta cinta hay una pequeña máquina (un cabezal) que puede moverse a la izquierda o a la derecha, leer lo que hay escrito, y escribir cosas nuevas.
+                    </p>
+                    <p>
+                        Aunque suena simple, <strong>Alan Turing</strong> demostró en 1936 que este modelo teórico es capaz de resolver cualquier algoritmo que una computadora moderna pueda procesar.
+                    </p>
+                    
+                    <hr class="my-4">
+                    
+                    <h4>Componentes Clave:</h4>
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">📼 <strong>Cinta Infinita:</strong> La memoria de la máquina.</li>
+                        <li class="list-group-item">👀 <strong>Cabezal:</strong> Lee y escribe símbolos.</li>
+                        <li class="list-group-item">🚦 <strong>Estado:</strong> La "memoria actual" de qué está haciendo la máquina.</li>
+                        <li class="list-group-item">📜 <strong>Tabla de Instrucciones:</strong> El código que le dice qué hacer.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- 3. El Simulador Incrustado -->
+        <div class="row">
+            <div class="col-12 text-center">
+                <h2 class="mb-3">Simulador Interactivo</h2>
+                <p class="text-muted mb-4">Prueba cargar ejemplos o editar el código en el panel derecho del simulador.</p>
+                
+                <!-- AQUÍ OCURRE LA MAGIA: Incrustamos el proyecto original sin instalar nada -->
+                <iframe 
+                    src="https://turingmachine.io/" 
+                    class="simulator-container" 
+                    frameborder="0">
+                </iframe>
+                
+                <p class="mt-2"><small>Simulador creado originalmente por <a href="https://turingmachine.io/" target="_blank">turingmachine.io</a></small></p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Pie de página -->
+    <footer class="text-center py-4 text-muted mt-5">
+        <p>Material educativo creado para fines didácticos.</p>
+    </footer>
+
+</body>
+</html>
